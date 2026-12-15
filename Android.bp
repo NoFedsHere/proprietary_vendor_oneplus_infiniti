@@ -9529,6 +9529,7 @@ cc_prebuilt_library_shared {
                 "libgralloc.qti",
                 "libgralloctypes",
                 "camera.oemlayer.healthmonitor",
+                "libhwconfigurationutil",
                 "libc",
                 "libm",
                 "libdl",
